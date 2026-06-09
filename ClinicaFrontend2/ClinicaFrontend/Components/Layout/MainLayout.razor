@@ -1,0 +1,45 @@
+﻿@inherits LayoutComponentBase
+
+<div class="page">
+    <div class="sidebar">
+        <NavMenu />
+    </div>
+
+    <main>
+        <div class="top-row px-4">
+            <span class="d-none d-md-inline fw-semibold text-dark" style="font-size:0.9rem;">
+                Sistema de Gestión Clínica
+            </span>
+
+            <div class="d-flex align-items-center gap-2 ms-auto">
+                <!-- Avatar -->
+                <span class="d-inline-flex align-items-center justify-content-center rounded-circle text-white fw-bold"
+                      style="width:34px; height:34px; font-size:0.75rem; background: linear-gradient(135deg, #052767, #3a0647);">
+                    YW
+                </span>
+                <!-- Nombre y rol -->
+                <div class="d-none d-sm-flex flex-column lh-1">
+                    <span class="fw-semibold text-dark" style="font-size:0.82rem;">Dra. Yeniwiwi</span>
+                    <small class="text-secondary" style="font-size:0.7rem;">Medicina General</small>
+                </div>
+                <!-- Cerrar sesión -->
+                <button class="btn btn-sm btn-light border-0 ms-1 d-flex align-items-center" title="Cerrar sesión" style="padding:0.35rem;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="text-secondary" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd" d="M10 12.5a.5.5 0 0 1-.5.5h-8a.5.5 0 0 1-.5-.5v-9a.5.5 0 0 1 .5-.5h8a.5.5 0 0 1 .5.5v2a.5.5 0 0 0 1 0v-2A1.5 1.5 0 0 0 9.5 2h-8A1.5 1.5 0 0 0 0 3.5v9A1.5 1.5 0 0 0 1.5 14h8a1.5 1.5 0 0 0 1.5-1.5v-2a.5.5 0 0 0-1 0v2z"/>
+                        <path fill-rule="evenodd" d="M15.854 8.354a.5.5 0 0 0 0-.708l-3-3a.5.5 0 0 0-.708.708L14.293 7.5H5.5a.5.5 0 0 0 0 1h8.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3z"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <article class="content px-4">
+            @Body
+        </article>
+    </main>
+</div>
+
+<div id="blazor-error-ui" data-nosnippet>
+    An unhandled error has occurred.
+    <a href="." class="reload">Reload</a>
+    <span class="dismiss">🗙</span>
+</div>

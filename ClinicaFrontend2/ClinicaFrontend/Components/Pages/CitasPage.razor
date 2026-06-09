@@ -1,0 +1,215 @@
+﻿@page "/citas"
+@using ClinicaFrontend.Models
+@using ClinicaFrontend.Services
+@using ClinicaFrontend.Components.Common
+@inject CitasService CitasService
+@inject PacientesService PacientesService
+@rendermode InteractiveServer
+
+<h2>Citas Médicas</h2>
+
+<LoadingSpinner Visible="cargando" Mensaje="Cargando citas..." />
+<ErrorAlert Mensaje="@error" OnLimpiar="@(() => error = "")" />
+
+@if (!cargando)
+{
+    <div class="row mb-3">
+        <div class="col-md-3">
+            <label class="form-label">Filtrar por estado</label>
+            <select class="form-select" @bind="filtroEstado" @bind:after="FiltrarCitas">
+                <option value="">Todos</option>
+                <option value="programada">Programada</option>
+                <option value="atendida">Atendida</option>
+                <option value="cancelada">Cancelada</option>
+            </select>
+        </div>
+        <div class="col-md-3">
+            <label class="form-label">Filtrar por paciente</label>
+            <input class="form-control" placeholder="Nombre del paciente"
+                   @bind="filtroPaciente" @bind:event="oninput" @bind:after="FiltrarCitas" />
+        </div>
+        <div class="col-md-3">
+            <label class="form-label">Filtrar por fecha</label>
+            <input type="date" class="form-control" @bind="filtroFecha" @bind:after="FiltrarCitas" />
+        </div>
+        <div class="col-md-3 d-flex align-items-end">
+            <button class="btn btn-primary w-100" @onclick="AbrirFormularioNuevo">
+                + Nueva cita
+            </button>
+        </div>
+    </div>
+
+    @if (mostrarFormulario)
+    {
+        <div class="card mb-4 border-primary">
+            <div class="card-header bg-primary text-white">
+                @(citaSeleccionada?.Id > 0 ? "Editar cita" : "Nueva cita")
+            </div>
+            <div class="card-body">
+                <FormularioCita Cita="citaSeleccionada!" Pacientes="pacientes"
+                                OnGuardado="OnCitaGuardada" OnCancelar="CerrarFormulario" />
+            </div>
+        </div>
+    }
+
+    <table class="table table-striped table-hover">
+        <thead class="table-dark">
+            <tr>
+                <th>Paciente</th>
+                <th>Fecha y hora</th>
+                <th>Motivo</th>
+                <th>Médico</th>
+                <th>Estado</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var cita in citasFiltradas)
+            {
+                <tr>
+                    <td>@cita.PacienteNombre</td>
+                    <td>@cita.FechaHora.ToString("dd/MM/yyyy HH:mm")</td>
+                    <td>@cita.Motivo</td>
+                    <td>@cita.Medico</td>
+                    <td>
+                        <span class="badge @BadgeEstado(cita.Estado)">@cita.Estado</span>
+                    </td>
+                    <td>
+                        <button class="btn btn-sm btn-warning me-1"
+                                @onclick="() => EditarCita(cita)"
+                                disabled="@(cita.Estado == "cancelada")">
+                            Editar
+                        </button>
+                        <button class="btn btn-sm btn-danger"
+                                @onclick="() => ConfirmarCancelacion(cita)"
+                                disabled="@(cita.Estado == "cancelada")">
+                            Cancelar
+                        </button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    @if (!citasFiltradas.Any())
+    {
+        <p class="text-center text-muted mt-3">No se encontraron citas.</p>
+    }
+}
+
+@if (mostrarConfirmacion)
+{
+    <div class="modal d-block" tabindex="-1" style="background:rgba(0,0,0,0.5)">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Confirmar cancelación</h5>
+                </div>
+                <div class="modal-body">
+                    ¿Estás seguro de cancelar la cita de
+                    <strong>@citaACancelar?.PacienteNombre</strong>?
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary"
+                            @onclick="() => mostrarConfirmacion = false">No</button>
+                    <button class="btn btn-danger"
+                            @onclick="EjecutarCancelacion">Sí, cancelar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+
+@code {
+    private List<Cita> todasLasCitas = new();
+    private List<Cita> citasFiltradas = new();
+    private List<Paciente> pacientes = new();
+    private Cita? citaSeleccionada;
+    private Cita? citaACancelar;
+    private bool cargando = true;
+    private bool mostrarFormulario = false;
+    private bool mostrarConfirmacion = false;
+    private string error = "";
+    private string filtroEstado = "";
+    private string filtroPaciente = "";
+    private DateTime? filtroFecha;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await Cargar();
+    }
+
+    private async Task Cargar()
+    {
+        cargando = true;
+        try
+        {
+            todasLasCitas = await CitasService.ObtenerTodas();
+            pacientes = await PacientesService.ObtenerActivos();
+            FiltrarCitas();
+        }
+        catch
+        {
+            error = "No se pudieron cargar las citas.";
+        }
+        finally { cargando = false; }
+    }
+
+    private void FiltrarCitas()
+    {
+        citasFiltradas = todasLasCitas
+            .Where(c =>
+                (string.IsNullOrEmpty(filtroEstado) || c.Estado == filtroEstado) &&
+                (string.IsNullOrEmpty(filtroPaciente) ||
+                    c.PacienteNombre.Contains(filtroPaciente, StringComparison.OrdinalIgnoreCase)) &&
+                (filtroFecha == null || c.FechaHora.Date == filtroFecha.Value.Date)
+            ).ToList();
+    }
+
+    private void AbrirFormularioNuevo()
+    {
+        citaSeleccionada = new Cita();
+        mostrarFormulario = true;
+    }
+
+    private void EditarCita(Cita cita)
+    {
+        citaSeleccionada = new Cita
+        {
+            Id = cita.Id, PacienteId = cita.PacienteId, FechaHora = cita.FechaHora,
+            Motivo = cita.Motivo, Medico = cita.Medico, Estado = cita.Estado
+        };
+        mostrarFormulario = true;
+    }
+
+    private void ConfirmarCancelacion(Cita cita)
+    {
+        citaACancelar = cita;
+        mostrarConfirmacion = true;
+    }
+
+    private async Task EjecutarCancelacion()
+    {
+        if (citaACancelar == null) return;
+        var (ok, err) = await CitasService.Cancelar(citaACancelar.Id);
+        mostrarConfirmacion = false;
+        if (ok) await Cargar();
+        else error = err;
+    }
+
+    private async Task OnCitaGuardada()
+    {
+        mostrarFormulario = false;
+        await Cargar();
+    }
+
+    private void CerrarFormulario() => mostrarFormulario = false;
+
+    private string BadgeEstado(string estado) => estado switch
+    {
+        "programada" => "bg-primary",
+        "atendida" => "bg-success",
+        "cancelada" => "bg-secondary",
+        _ => "bg-light text-dark"
+    };
+}

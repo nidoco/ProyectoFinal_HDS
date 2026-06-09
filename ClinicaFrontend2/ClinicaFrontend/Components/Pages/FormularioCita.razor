@@ -1,0 +1,102 @@
+﻿@using ClinicaFrontend.Models
+@using ClinicaFrontend.Services
+@inject CitasService CitasService
+
+<EditForm Model="Cita" OnValidSubmit="Guardar">
+    <DataAnnotationsValidator />
+    <ValidationSummary class="alert alert-warning" />
+
+    @if (!string.IsNullOrEmpty(errorLocal))
+    {
+        <div class="alert alert-danger">@errorLocal</div>
+    }
+
+    <div class="row g-3">
+        <div class="col-md-6">
+            <label class="form-label">Paciente *</label>
+            <InputSelect class="form-select" @bind-Value="Cita.PacienteId">
+                <option value="0">-- Selecciona paciente --</option>
+                @foreach (var p in Pacientes)
+                {
+                    <option value="@p.Id">@p.NombreCompleto</option>
+                }
+            </InputSelect>
+            <ValidationMessage For="() => Cita.PacienteId" />
+        </div>
+
+        <div class="col-md-6">
+            <label class="form-label">Fecha y hora *</label>
+            <InputDate Type="InputDateType.DateTimeLocal" class="form-control"
+                       @bind-Value="Cita.FechaHora" />
+            <ValidationMessage For="() => Cita.FechaHora" />
+        </div>
+
+        <div class="col-md-6">
+            <label class="form-label">Médico *</label>
+            <InputText class="form-control" @bind-Value="Cita.Medico"
+                       placeholder="Nombre del médico" />
+            <ValidationMessage For="() => Cita.Medico" />
+        </div>
+
+        <div class="col-md-6">
+            <label class="form-label">Estado</label>
+            <InputSelect class="form-select" @bind-Value="Cita.Estado">
+                <option value="programada">Programada</option>
+                <option value="atendida">Atendida</option>
+                <option value="cancelada">Cancelada</option>
+            </InputSelect>
+        </div>
+
+        <div class="col-12">
+            <label class="form-label">Motivo * (mínimo 5 caracteres)</label>
+            <InputTextArea class="form-control" @bind-Value="Cita.Motivo" rows="2" />
+            <ValidationMessage For="() => Cita.Motivo" />
+        </div>
+    </div>
+
+    <div class="mt-3 d-flex gap-2">
+        <button type="submit" class="btn btn-success" disabled="@guardando">
+            @(guardando ? "Guardando..." : "Guardar cita")
+        </button>
+        <button type="button" class="btn btn-outline-secondary" @onclick="OnCancelar">
+            Cancelar
+        </button>
+    </div>
+</EditForm>
+
+@code {
+    [Parameter, EditorRequired] public Cita Cita { get; set; } = new();
+    [Parameter, EditorRequired] public List<Paciente> Pacientes { get; set; } = new();
+    [Parameter] public EventCallback OnGuardado { get; set; }
+    [Parameter] public EventCallback OnCancelar { get; set; }
+
+    private bool guardando = false;
+    private string errorLocal = "";
+
+    private async Task Guardar()
+    {
+        if (Cita.FechaHora < DateTime.Now)
+        {
+            errorLocal = "La fecha de la cita no puede ser en el pasado.";
+            return;
+        }
+
+        if (Cita.PacienteId == 0)
+        {
+            errorLocal = "Debes seleccionar un paciente.";
+            return;
+        }
+
+        guardando = true;
+        errorLocal = "";
+
+        var (ok, err) = Cita.Id == 0
+            ? await CitasService.Crear(Cita)
+            : await CitasService.Actualizar(Cita.Id, Cita);
+
+        guardando = false;
+
+        if (ok) await OnGuardado.InvokeAsync();
+        else errorLocal = err;
+    }
+}

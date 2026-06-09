@@ -1,0 +1,72 @@
+﻿@using ClinicaFrontend.Models
+@using ClinicaFrontend.Services
+@inject EvolucionesService EvolucionesService
+
+<EditForm Model="evolucion" OnValidSubmit="Guardar">
+    <DataAnnotationsValidator />
+    <ValidationSummary class="alert alert-warning" />
+
+    @if (!string.IsNullOrEmpty(errorLocal))
+    {
+        <div class="alert alert-danger">@errorLocal</div>
+    }
+
+    <div class="row g-3">
+        <div class="col-md-4">
+            <label class="form-label">Fecha * (no futura)</label>
+            <InputDate class="form-control" @bind-Value="evolucion.Fecha" />
+            <ValidationMessage For="() => evolucion.Fecha" />
+        </div>
+
+        <div class="col-md-8">
+            <label class="form-label">Diagnóstico *</label>
+            <InputText class="form-control" @bind-Value="evolucion.Diagnostico" />
+            <ValidationMessage For="() => evolucion.Diagnostico" />
+        </div>
+
+        <div class="col-12">
+            <label class="form-label">Tratamiento *</label>
+            <InputTextArea class="form-control" @bind-Value="evolucion.Tratamiento" rows="2" />
+            <ValidationMessage For="() => evolucion.Tratamiento" />
+        </div>
+
+        <div class="col-12">
+            <label class="form-label">Notas adicionales</label>
+            <InputTextArea class="form-control" @bind-Value="evolucion.NotasAdicionales" rows="2" />
+        </div>
+    </div>
+
+    <div class="mt-3 d-flex gap-2">
+        <button type="submit" class="btn btn-success" disabled="@guardando">
+            @(guardando ? "Guardando..." : "Guardar evolución")
+        </button>
+        <button type="button" class="btn btn-outline-secondary" @onclick="OnCancelar">
+            Cancelar
+        </button>
+    </div>
+</EditForm>
+
+@code {
+    [Parameter] public int PacienteId { get; set; }
+    [Parameter] public EventCallback OnGuardado { get; set; }
+    [Parameter] public EventCallback OnCancelar { get; set; }
+
+    private Evolucion evolucion = new();
+    private bool guardando = false;
+    private string errorLocal = "";
+
+    protected override void OnParametersSet()
+    {
+        evolucion = new Evolucion { PacienteId = PacienteId, Fecha = DateTime.Today };
+    }
+
+    private async Task Guardar()
+    {
+        guardando = true;
+        errorLocal = "";
+        var (ok, err) = await EvolucionesService.Agregar(evolucion);
+        guardando = false;
+        if (ok) await OnGuardado.InvokeAsync();
+        else errorLocal = err;
+    }
+}

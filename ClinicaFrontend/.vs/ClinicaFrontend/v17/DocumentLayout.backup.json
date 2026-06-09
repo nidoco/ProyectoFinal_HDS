@@ -1,0 +1,443 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|c:\\users\\jenni\\downloads\\6tosemestre\\hds\\clinicafrontend\\clinicafrontend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|solutionrelative:clinicafrontend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|c:\\users\\jenni\\downloads\\6tosemestre\\hds\\clinicafrontend\\clinicafrontend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|solutionrelative:clinicafrontend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BA26AC9-67D5-416F-BDC0-D6A161F2AC12}|ClinicaBackend\\ClinicaBackend.csproj|c:\\users\\jenni\\downloads\\6tosemestre\\hds\\clinicafrontend\\clinicabackend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3BA26AC9-67D5-416F-BDC0-D6A161F2AC12}|ClinicaBackend\\ClinicaBackend.csproj|solutionrelative:clinicabackend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BA26AC9-67D5-416F-BDC0-D6A161F2AC12}|ClinicaBackend\\ClinicaBackend.csproj|c:\\users\\jenni\\downloads\\6tosemestre\\hds\\clinicafrontend\\clinicabackend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BA26AC9-67D5-416F-BDC0-D6A161F2AC12}|ClinicaBackend\\ClinicaBackend.csproj|solutionrelative:clinicabackend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|c:\\users\\jenni\\downloads\\6tosemestre\\hds\\clinicafrontend\\clinicafrontend\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|solutionrelative:clinicafrontend\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|c:\\users\\jenni\\downloads\\6tosemestre\\hds\\clinicafrontend\\clinicafrontend\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|solutionrelative:clinicafrontend\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|c:\\users\\jenni\\downloads\\6tosemestre\\hds\\clinicafrontend\\clinicafrontend\\services\\evolucionesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|solutionrelative:clinicafrontend\\services\\evolucionesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|c:\\users\\jenni\\downloads\\6tosemestre\\hds\\clinicafrontend\\clinicafrontend\\models\\paciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|solutionrelative:clinicafrontend\\models\\paciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|c:\\users\\jenni\\downloads\\6tosemestre\\hds\\clinicafrontend\\clinicafrontend\\models\\evolucion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|solutionrelative:clinicafrontend\\models\\evolucion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|c:\\users\\jenni\\downloads\\6tosemestre\\hds\\clinicafrontend\\clinicafrontend\\models\\cita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|solutionrelative:clinicafrontend\\models\\cita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|c:\\users\\jenni\\downloads\\6tosemestre\\hds\\clinicafrontend\\clinicafrontend\\components\\pages\\citaspage.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|solutionrelative:clinicafrontend\\components\\pages\\citaspage.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|c:\\users\\jenni\\downloads\\6tosemestre\\hds\\clinicafrontend\\clinicafrontend\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|solutionrelative:clinicafrontend\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|c:\\users\\jenni\\downloads\\6tosemestre\\hds\\clinicafrontend\\clinicafrontend\\components\\pages\\historialpage.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|solutionrelative:clinicafrontend\\components\\pages\\historialpage.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|c:\\users\\jenni\\downloads\\6tosemestre\\hds\\clinicafrontend\\clinicafrontend\\components\\pages\\formulariocita.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|solutionrelative:clinicafrontend\\components\\pages\\formulariocita.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|c:\\users\\jenni\\downloads\\6tosemestre\\hds\\clinicafrontend\\clinicafrontend\\components\\historial\\nuevaevolucion.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|solutionrelative:clinicafrontend\\components\\historial\\nuevaevolucion.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|c:\\users\\jenni\\downloads\\6tosemestre\\hds\\clinicafrontend\\clinicafrontend\\components\\common\\erroralert.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|solutionrelative:clinicafrontend\\components\\common\\erroralert.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|c:\\users\\jenni\\downloads\\6tosemestre\\hds\\clinicafrontend\\clinicafrontend\\components\\common\\loadingspinner.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|solutionrelative:clinicafrontend\\components\\common\\loadingspinner.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|c:\\users\\jenni\\downloads\\6tosemestre\\hds\\clinicafrontend\\clinicafrontend\\services\\citasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|solutionrelative:clinicafrontend\\services\\citasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|c:\\users\\jenni\\downloads\\6tosemestre\\hds\\clinicafrontend\\clinicafrontend\\services\\pacienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA27B2B9-7F98-49B9-9C54-63B3351F5F96}|ClinicaFrontend\\ClinicaFrontend.csproj|solutionrelative:clinicafrontend\\services\\pacienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BA26AC9-67D5-416F-BDC0-D6A161F2AC12}|ClinicaBackend\\ClinicaBackend.csproj|c:\\users\\jenni\\downloads\\6tosemestre\\hds\\clinicafrontend\\clinicabackend\\controllers\\evolucionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BA26AC9-67D5-416F-BDC0-D6A161F2AC12}|ClinicaBackend\\ClinicaBackend.csproj|solutionrelative:clinicabackend\\controllers\\evolucionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BA26AC9-67D5-416F-BDC0-D6A161F2AC12}|ClinicaBackend\\ClinicaBackend.csproj|c:\\users\\jenni\\downloads\\6tosemestre\\hds\\clinicafrontend\\clinicabackend\\controllers\\citascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BA26AC9-67D5-416F-BDC0-D6A161F2AC12}|ClinicaBackend\\ClinicaBackend.csproj|solutionrelative:clinicabackend\\controllers\\citascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BA26AC9-67D5-416F-BDC0-D6A161F2AC12}|ClinicaBackend\\ClinicaBackend.csproj|c:\\users\\jenni\\downloads\\6tosemestre\\hds\\clinicafrontend\\clinicabackend\\controllers\\pacientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BA26AC9-67D5-416F-BDC0-D6A161F2AC12}|ClinicaBackend\\ClinicaBackend.csproj|solutionrelative:clinicabackend\\controllers\\pacientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BA26AC9-67D5-416F-BDC0-D6A161F2AC12}|ClinicaBackend\\ClinicaBackend.csproj|c:\\users\\jenni\\downloads\\6tosemestre\\hds\\clinicafrontend\\clinicabackend\\data\\clinicacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BA26AC9-67D5-416F-BDC0-D6A161F2AC12}|ClinicaBackend\\ClinicaBackend.csproj|solutionrelative:clinicabackend\\data\\clinicacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BA26AC9-67D5-416F-BDC0-D6A161F2AC12}|ClinicaBackend\\ClinicaBackend.csproj|c:\\users\\jenni\\downloads\\6tosemestre\\hds\\clinicafrontend\\clinicabackend\\models\\evolucion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BA26AC9-67D5-416F-BDC0-D6A161F2AC12}|ClinicaBackend\\ClinicaBackend.csproj|solutionrelative:clinicabackend\\models\\evolucion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BA26AC9-67D5-416F-BDC0-D6A161F2AC12}|ClinicaBackend\\ClinicaBackend.csproj|c:\\users\\jenni\\downloads\\6tosemestre\\hds\\clinicafrontend\\clinicabackend\\models\\cita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BA26AC9-67D5-416F-BDC0-D6A161F2AC12}|ClinicaBackend\\ClinicaBackend.csproj|solutionrelative:clinicabackend\\models\\cita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BA26AC9-67D5-416F-BDC0-D6A161F2AC12}|ClinicaBackend\\ClinicaBackend.csproj|c:\\users\\jenni\\downloads\\6tosemestre\\hds\\clinicafrontend\\clinicabackend\\models\\paciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BA26AC9-67D5-416F-BDC0-D6A161F2AC12}|ClinicaBackend\\ClinicaBackend.csproj|solutionrelative:clinicabackend\\models\\paciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 217,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaBackend\\Program.cs",
+              "RelativeDocumentMoniker": "ClinicaBackend\\Program.cs",
+              "ToolTip": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaBackend\\Program.cs",
+              "RelativeToolTip": "ClinicaBackend\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T00:03:08.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Program.cs",
+              "RelativeDocumentMoniker": "ClinicaFrontend\\Program.cs",
+              "ToolTip": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Program.cs",
+              "RelativeToolTip": "ClinicaFrontend\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T00:01:36.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EvolucionesService.cs",
+              "DocumentMoniker": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Services\\EvolucionesService.cs",
+              "RelativeDocumentMoniker": "ClinicaFrontend\\Services\\EvolucionesService.cs",
+              "ToolTip": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Services\\EvolucionesService.cs",
+              "RelativeToolTip": "ClinicaFrontend\\Services\\EvolucionesService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T00:27:25.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Paciente.cs",
+              "DocumentMoniker": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Models\\Paciente.cs",
+              "RelativeDocumentMoniker": "ClinicaFrontend\\Models\\Paciente.cs",
+              "ToolTip": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Models\\Paciente.cs",
+              "RelativeToolTip": "ClinicaFrontend\\Models\\Paciente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T00:23:58.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "NuevaEvolucion.razor",
+              "DocumentMoniker": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Components\\Historial\\NuevaEvolucion.razor",
+              "RelativeDocumentMoniker": "ClinicaFrontend\\Components\\Historial\\NuevaEvolucion.razor",
+              "ToolTip": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Components\\Historial\\NuevaEvolucion.razor",
+              "RelativeToolTip": "ClinicaFrontend\\Components\\Historial\\NuevaEvolucion.razor",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAAEcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T00:30:43.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "ClinicaFrontend\\Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "ClinicaFrontend\\Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T01:20:03.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\appsettings.json",
+              "RelativeDocumentMoniker": "ClinicaFrontend\\appsettings.json",
+              "ToolTip": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\appsettings.json",
+              "RelativeToolTip": "ClinicaFrontend\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-06T23:35:53.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaBackend\\appsettings.json",
+              "RelativeDocumentMoniker": "ClinicaBackend\\appsettings.json",
+              "ToolTip": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaBackend\\appsettings.json",
+              "RelativeToolTip": "ClinicaBackend\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-07T00:13:29.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Evolucion.cs",
+              "DocumentMoniker": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Models\\Evolucion.cs",
+              "RelativeDocumentMoniker": "ClinicaFrontend\\Models\\Evolucion.cs",
+              "ToolTip": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Models\\Evolucion.cs",
+              "RelativeToolTip": "ClinicaFrontend\\Models\\Evolucion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T00:25:42.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Cita.cs",
+              "DocumentMoniker": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Models\\Cita.cs",
+              "RelativeDocumentMoniker": "ClinicaFrontend\\Models\\Cita.cs",
+              "ToolTip": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Models\\Cita.cs",
+              "RelativeToolTip": "ClinicaFrontend\\Models\\Cita.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T00:24:26.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoadingSpinner.razor",
+              "DocumentMoniker": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Components\\Common\\LoadingSpinner.razor",
+              "RelativeDocumentMoniker": "ClinicaFrontend\\Components\\Common\\LoadingSpinner.razor",
+              "ToolTip": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Components\\Common\\LoadingSpinner.razor",
+              "RelativeToolTip": "ClinicaFrontend\\Components\\Common\\LoadingSpinner.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T00:28:49.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ErrorAlert.razor",
+              "DocumentMoniker": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Components\\Common\\ErrorAlert.razor",
+              "RelativeDocumentMoniker": "ClinicaFrontend\\Components\\Common\\ErrorAlert.razor",
+              "ToolTip": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Components\\Common\\ErrorAlert.razor",
+              "RelativeToolTip": "ClinicaFrontend\\Components\\Common\\ErrorAlert.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T00:29:38.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Components\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "ClinicaFrontend\\Components\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Components\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "ClinicaFrontend\\Components\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T01:54:34.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FormularioCita.razor",
+              "DocumentMoniker": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Components\\Pages\\FormularioCita.razor",
+              "RelativeDocumentMoniker": "ClinicaFrontend\\Components\\Pages\\FormularioCita.razor",
+              "ToolTip": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Components\\Pages\\FormularioCita.razor",
+              "RelativeToolTip": "ClinicaFrontend\\Components\\Pages\\FormularioCita.razor",
+              "ViewState": "AgIAADcAAAAAAAAAAAAUwGUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T00:35:10.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CitasPage.razor",
+              "DocumentMoniker": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Components\\Pages\\CitasPage.razor",
+              "RelativeDocumentMoniker": "ClinicaFrontend\\Components\\Pages\\CitasPage.razor",
+              "ToolTip": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Components\\Pages\\CitasPage.razor",
+              "RelativeToolTip": "ClinicaFrontend\\Components\\Pages\\CitasPage.razor",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAANYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T00:33:33.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HistorialPage.razor",
+              "DocumentMoniker": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Components\\Pages\\HistorialPage.razor",
+              "RelativeDocumentMoniker": "ClinicaFrontend\\Components\\Pages\\HistorialPage.razor",
+              "ToolTip": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Components\\Pages\\HistorialPage.razor",
+              "RelativeToolTip": "ClinicaFrontend\\Components\\Pages\\HistorialPage.razor",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAUwHkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T00:36:36.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "ClinicaFrontend\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "ClinicaFrontend\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T01:19:48.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CitasService.cs",
+              "DocumentMoniker": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Services\\CitasService.cs",
+              "RelativeDocumentMoniker": "ClinicaFrontend\\Services\\CitasService.cs",
+              "ToolTip": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Services\\CitasService.cs",
+              "RelativeToolTip": "ClinicaFrontend\\Services\\CitasService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T00:26:42.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PacienteService.cs",
+              "DocumentMoniker": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Services\\PacienteService.cs",
+              "RelativeDocumentMoniker": "ClinicaFrontend\\Services\\PacienteService.cs",
+              "ToolTip": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaFrontend\\Services\\PacienteService.cs",
+              "RelativeToolTip": "ClinicaFrontend\\Services\\PacienteService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T00:26:14.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EvolucionesController.cs",
+              "DocumentMoniker": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaBackend\\Controllers\\EvolucionesController.cs",
+              "RelativeDocumentMoniker": "ClinicaBackend\\Controllers\\EvolucionesController.cs",
+              "ToolTip": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaBackend\\Controllers\\EvolucionesController.cs",
+              "RelativeToolTip": "ClinicaBackend\\Controllers\\EvolucionesController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T00:13:09.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CitasController.cs",
+              "DocumentMoniker": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaBackend\\Controllers\\CitasController.cs",
+              "RelativeDocumentMoniker": "ClinicaBackend\\Controllers\\CitasController.cs",
+              "ToolTip": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaBackend\\Controllers\\CitasController.cs",
+              "RelativeToolTip": "ClinicaBackend\\Controllers\\CitasController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAcwFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T00:12:34.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PacientesController.cs",
+              "DocumentMoniker": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaBackend\\Controllers\\PacientesController.cs",
+              "RelativeDocumentMoniker": "ClinicaBackend\\Controllers\\PacientesController.cs",
+              "ToolTip": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaBackend\\Controllers\\PacientesController.cs",
+              "RelativeToolTip": "ClinicaBackend\\Controllers\\PacientesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T00:11:56.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ClinicaContext.cs",
+              "DocumentMoniker": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaBackend\\Data\\ClinicaContext.cs",
+              "RelativeDocumentMoniker": "ClinicaBackend\\Data\\ClinicaContext.cs",
+              "ToolTip": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaBackend\\Data\\ClinicaContext.cs",
+              "RelativeToolTip": "ClinicaBackend\\Data\\ClinicaContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T00:11:18.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Evolucion.cs",
+              "DocumentMoniker": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaBackend\\Models\\Evolucion.cs",
+              "RelativeDocumentMoniker": "ClinicaBackend\\Models\\Evolucion.cs",
+              "ToolTip": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaBackend\\Models\\Evolucion.cs",
+              "RelativeToolTip": "ClinicaBackend\\Models\\Evolucion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T00:10:26.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Cita.cs",
+              "DocumentMoniker": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaBackend\\Models\\Cita.cs",
+              "RelativeDocumentMoniker": "ClinicaBackend\\Models\\Cita.cs",
+              "ToolTip": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaBackend\\Models\\Cita.cs",
+              "RelativeToolTip": "ClinicaBackend\\Models\\Cita.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T00:10:03.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Paciente.cs",
+              "DocumentMoniker": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaBackend\\Models\\Paciente.cs",
+              "RelativeDocumentMoniker": "ClinicaBackend\\Models\\Paciente.cs",
+              "ToolTip": "C:\\Users\\jenni\\Downloads\\6toSemestre\\HDS\\ClinicaFrontend\\ClinicaBackend\\Models\\Paciente.cs",
+              "RelativeToolTip": "ClinicaBackend\\Models\\Paciente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T00:09:45.072Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

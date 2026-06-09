@@ -1,0 +1,18 @@
+﻿@if (!string.IsNullOrEmpty(Mensaje))
+{
+    <div class="alert alert-danger alert-dismissible fade show" role="alert">
+        <strong>Error:</strong> @Mensaje
+        <button type="button" class="btn-close" @onclick="Limpiar"></button>
+    </div>
+}
+
+@code {
+    [Parameter] public string Mensaje { get; set; } = "";
+    [Parameter] public EventCallback OnLimpiar { get; set; }
+
+    private async Task Limpiar()
+    {
+        Mensaje = "";
+        await OnLimpiar.InvokeAsync();
+    }
+}

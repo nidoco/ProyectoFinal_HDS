@@ -1,0 +1,122 @@
+﻿@page "/historial"
+@using ClinicaFrontend.Models
+@using ClinicaFrontend.Services
+@using ClinicaFrontend.Components.Common
+@using ClinicaFrontend.Components.Historial
+@inject PacientesService PacientesService
+@inject EvolucionesService EvolucionesService
+@rendermode InteractiveServer
+
+<h2>Historial Clínico</h2>
+
+<LoadingSpinner Visible="cargandoPacientes" Mensaje="Cargando pacientes..." />
+<ErrorAlert Mensaje="@error" OnLimpiar="@(() => error = "")" />
+
+@if (!cargandoPacientes)
+{
+    <div class="row mb-4">
+        <div class="col-md-5">
+            <label class="form-label">Selecciona un paciente</label>
+            <select class="form-select" @bind="pacienteSeleccionadoId" @bind:after="CargarHistorial">
+                <option value="0">-- Selecciona paciente --</option>
+                @foreach (var p in pacientes)
+                {
+                    <option value="@p.Id">@p.NombreCompleto</option>
+                }
+            </select>
+        </div>
+    </div>
+
+    @if (pacienteSeleccionadoId > 0)
+    {
+        <LoadingSpinner Visible="cargandoHistorial" Mensaje="Cargando historial..." />
+
+        @if (!cargandoHistorial)
+        {
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h5>Evoluciones del paciente</h5>
+                <button class="btn btn-primary" @onclick="() => mostrarFormulario = true">
+                    + Agregar evolución
+                </button>
+            </div>
+
+            @if (mostrarFormulario)
+            {
+                <div class="card border-primary mb-4">
+                    <div class="card-header bg-primary text-white">Nueva evolución</div>
+                    <div class="card-body">
+                        <NuevaEvolucion PacienteId="pacienteSeleccionadoId"
+                                        OnGuardado="OnEvolucionGuardada"
+                                        OnCancelar="@(() => mostrarFormulario = false)" />
+                    </div>
+                </div>
+            }
+
+            @if (evoluciones.Any())
+            {
+                @foreach (var ev in evoluciones)
+                {
+                    <div class="card mb-3 shadow-sm">
+                        <div class="card-header d-flex justify-content-between">
+                            <strong>@ev.Fecha.ToString("dd/MM/yyyy")</strong>
+                            <span class="badge bg-info text-dark">Evolución #@ev.Id</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <p><strong>Diagnóstico:</strong> @ev.Diagnostico</p>
+                                    <p><strong>Tratamiento:</strong> @ev.Tratamiento</p>
+                                </div>
+                                <div class="col-md-6">
+                                    @if (!string.IsNullOrEmpty(ev.NotasAdicionales))
+                                    {
+                                        <p><strong>Notas:</strong> @ev.NotasAdicionales</p>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                }
+            }
+            else
+            {
+                <p class="text-muted text-center mt-3">
+                    Este paciente no tiene evoluciones registradas.
+                </p>
+            }
+        }
+    }
+}
+
+@code {
+    private List<Paciente> pacientes = new();
+    private List<Evolucion> evoluciones = new();
+    private int pacienteSeleccionadoId = 0;
+    private bool cargandoPacientes = true;
+    private bool cargandoHistorial = false;
+    private bool mostrarFormulario = false;
+    private string error = "";
+
+    protected override async Task OnInitializedAsync()
+    {
+        try { pacientes = await PacientesService.ObtenerActivos(); }
+        catch { error = "No se pudieron cargar los pacientes."; }
+        finally { cargandoPacientes = false; }
+    }
+
+    private async Task CargarHistorial()
+    {
+        if (pacienteSeleccionadoId == 0) return;
+        cargandoHistorial = true;
+        mostrarFormulario = false;
+        try { evoluciones = await EvolucionesService.ObtenerPorPaciente(pacienteSeleccionadoId); }
+        catch { error = "No se pudo cargar el historial del paciente."; }
+        finally { cargandoHistorial = false; }
+    }
+
+    private async Task OnEvolucionGuardada()
+    {
+        mostrarFormulario = false;
+        await CargarHistorial();
+    }
+}

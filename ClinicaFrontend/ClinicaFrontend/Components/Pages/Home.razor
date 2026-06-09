@@ -1,0 +1,203 @@
+﻿@page "/"
+
+<PageTitle>Dashboard - Gestión Clínica</PageTitle>
+
+<!-- Header del Dashboard -->
+<div class="d-flex justify-content-between align-items-end mb-4">
+    <div>
+        <h4 class="fw-bold text-dark mb-1">Panel de Control</h4>
+        <p class="text-secondary mb-0" style="font-size: 0.88rem;">
+            Resumen del día — @DateTime.Today.ToString("dddd, dd MMMM yyyy")
+        </p>
+    </div>
+</div>
+
+<!-- Bienvenida con estadística destacada -->
+<div class="rounded-4 p-4 mb-4 text-white position-relative overflow-hidden" style="background: linear-gradient(135deg, #1e2a4a 0%, #3b1f5e 100%);">
+    <div class="row align-items-center">
+        <div class="col-md-7">
+            <h5 class="fw-bold mb-2">Bienvenida</h5>
+            <a href="citas" class="btn btn-light btn-sm rounded-pill px-4 fw-semibold">
+                Ir a mis citas →
+            </a>
+        </div>
+        <div class="col-md-5 d-none d-md-flex justify-content-center">
+            <div class="d-flex gap-4 text-center">
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Grid principal -->
+<div class="row g-4">
+
+    <!-- Columna izquierda: Próximas citas -->
+    <div class="col-lg-7">
+        <div class="bg-white rounded-4 shadow-sm h-100">
+            <div class="d-flex justify-content-between align-items-center px-4 pt-4 pb-2">
+                <h6 class="fw-bold text-dark mb-0">Próximas consultas</h6>
+                <a href="citas" class="text-decoration-none text-secondary fw-medium" style="font-size:0.8rem;">Ver agenda completa</a>
+            </div>
+
+            <div class="px-4 pb-4">
+                <!-- Cita próxima destacada -->
+                <div class="rounded-3 p-3 mb-3 border-start border-4 border-primary" style="background-color: #f0f4ff;">
+                    <div class="d-flex justify-content-between align-items-start">
+                        <div>
+                            <span class="badge bg-primary rounded-pill mb-2" style="font-size:0.7rem;">SIGUIENTE</span>
+                            <p class="fw-semibold text-dark mb-1" style="font-size:0.92rem;">Carlos Sánchez</p>
+                            <small class="text-muted">Dolor lumbar — Dr. García</small>
+                        </div>
+                        <div class="text-end">
+                            <span class="d-block fw-bold text-primary" style="font-size:1.2rem;">11:00</span>
+                            <small class="text-muted">AM</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lista de citas restantes -->
+                <div class="d-flex align-items-center py-3 border-bottom">
+                    <div class="text-center me-3" style="min-width:50px;">
+                        <span class="d-block fw-bold text-dark" style="font-size:0.95rem;">14:00</span>
+                        <small class="text-muted" style="font-size:0.65rem;">PM</small>
+                    </div>
+                    <div class="flex-grow-1">
+                        <span class="d-block fw-medium text-dark" style="font-size:0.88rem;">Ana Torres</span>
+                        <small class="text-muted">Revisión de estudios</small>
+                    </div>
+                    <span class="badge rounded-pill bg-primary bg-opacity-10 text-primary" style="font-size:0.7rem;">Programada</span>
+                </div>
+
+                <div class="d-flex align-items-center py-3 border-bottom">
+                    <div class="text-center me-3" style="min-width:50px;">
+                        <span class="d-block fw-bold text-dark" style="font-size:0.95rem;">16:30</span>
+                        <small class="text-muted" style="font-size:0.65rem;">PM</small>
+                    </div>
+                    <div class="flex-grow-1">
+                        <span class="d-block fw-medium text-dark" style="font-size:0.88rem;">Roberto Díaz</span>
+                        <small class="text-muted">Seguimiento diabetes</small>
+                    </div>
+                    <span class="badge rounded-pill bg-primary bg-opacity-10 text-primary" style="font-size:0.7rem;">Programada</span>
+                </div>
+
+                <!-- Citas ya pasadas (muted) -->
+                <div class="d-flex align-items-center py-3 opacity-50">
+                    <div class="text-center me-3" style="min-width:50px;">
+                        <span class="d-block fw-bold" style="font-size:0.95rem;">09:00</span>
+                        <small class="text-muted" style="font-size:0.65rem;">AM</small>
+                    </div>
+                    <div class="flex-grow-1">
+                        <span class="d-block fw-medium" style="font-size:0.88rem;">Juan Pérez López</span>
+                        <small class="text-muted">Consulta general</small>
+                    </div>
+                    <span class="badge rounded-pill bg-success bg-opacity-10 text-success" style="font-size:0.7rem;">✓ Atendida</span>
+                </div>
+
+                <div class="d-flex align-items-center py-3 opacity-50">
+                    <div class="text-center me-3" style="min-width:50px;">
+                        <span class="d-block fw-bold" style="font-size:0.95rem;">10:30</span>
+                        <small class="text-muted" style="font-size:0.65rem;">AM</small>
+                    </div>
+                    <div class="flex-grow-1">
+                        <span class="d-block fw-medium" style="font-size:0.88rem;">María Rodríguez</span>
+                        <small class="text-muted">Control prenatal</small>
+                    </div>
+                    <span class="badge rounded-pill bg-success bg-opacity-10 text-success" style="font-size:0.7rem;">✓ Atendida</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Columna derecha: Acciones + Actividad reciente -->
+    <div class="col-lg-5">
+
+        <!-- Acciones rápidas -->
+        <div class="row g-3 mb-4">
+            <div class="col-6">
+                <a href="citas" class="text-decoration-none">
+                    <div class="bg-white rounded-4 shadow-sm p-4 text-center h-100 border border-transparent" style="transition: all 0.2s;">
+                        <div class="d-inline-flex align-items-center justify-content-center rounded-circle mb-3" style="width:52px; height:52px; background: linear-gradient(135deg, #1e2a4a, #3b1f5e);">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="white" viewBox="0 0 16 16">
+                                <path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4z"/>
+                                <path d="M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5zM1 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4H1z"/>
+                            </svg>
+                        </div>
+                        <span class="d-block fw-semibold text-dark" style="font-size:0.88rem;">Nueva Cita</span>
+                        <small class="text-muted" style="font-size:0.72rem;">Agendar consulta</small>
+                    </div>
+                </a>
+            </div>
+            <div class="col-6">
+                <a href="historial" class="text-decoration-none">
+                    <div class="bg-white rounded-4 shadow-sm p-4 text-center h-100 border border-transparent" style="transition: all 0.2s;">
+                        <div class="d-inline-flex align-items-center justify-content-center rounded-circle mb-3" style="width:52px; height:52px; background: linear-gradient(135deg, #065f46, #0d9488);">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="white" viewBox="0 0 16 16">
+                                <path d="M5 8a1 1 0 1 1-2 0 1 1 0 0 1 2 0zm3 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0zm3 1a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/>
+                                <path d="M2.5 1A1.5 1.5 0 0 0 1 2.5v11A1.5 1.5 0 0 0 2.5 15h11a1.5 1.5 0 0 0 1.5-1.5v-11A1.5 1.5 0 0 0 13.5 1h-11zM2 2.5a.5.5 0 0 1 .5-.5h11a.5.5 0 0 1 .5.5v11a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5v-11z"/>
+                            </svg>
+                        </div>
+                        <span class="d-block fw-semibold text-dark" style="font-size:0.88rem;">Historial</span>
+                        <small class="text-muted" style="font-size:0.72rem;">Ver evoluciones</small>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <!-- Actividad reciente -->
+        <div class="bg-white rounded-4 shadow-sm">
+            <div class="px-4 pt-4 pb-2">
+                <h6 class="fw-bold text-dark mb-0" style="font-size:0.9rem;">Actividad reciente</h6>
+            </div>
+            <div class="px-4 pb-4">
+                <div class="d-flex align-items-start gap-3 py-3 border-bottom">
+                    <span class="d-inline-flex align-items-center justify-content-center rounded-circle bg-success bg-opacity-10 text-success flex-shrink-0" style="width:32px;height:32px;">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16">
+                            <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM6.97 11.03a.75.75 0 0 0 1.07 0l3.992-4.99a.75.75 0 1 0-1.08-1.04L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03z"/>
+                        </svg>
+                    </span>
+                    <div>
+                        <p class="mb-0 fw-medium text-dark" style="font-size:0.84rem;">Cita atendida</p>
+                        <small class="text-muted" style="font-size:0.72rem;">María Rodríguez — hace 45 min</small>
+                    </div>
+                </div>
+
+                <div class="d-flex align-items-start gap-3 py-3 border-bottom">
+                    <span class="d-inline-flex align-items-center justify-content-center rounded-circle bg-primary bg-opacity-10 text-primary flex-shrink-0" style="width:32px;height:32px;">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16">
+                            <path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4z"/>
+                        </svg>
+                    </span>
+                    <div>
+                        <p class="mb-0 fw-medium text-dark" style="font-size:0.84rem;">Nueva evolución registrada</p>
+                        <small class="text-muted" style="font-size:0.72rem;">Juan Pérez López — hace 1h</small>
+                    </div>
+                </div>
+
+                <div class="d-flex align-items-start gap-3 py-3 border-bottom">
+                    <span class="d-inline-flex align-items-center justify-content-center rounded-circle bg-warning bg-opacity-10 text-warning flex-shrink-0" style="width:32px;height:32px;">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16">
+                            <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm.93-9.412-1 4.705c-.07.34.029.533.304.533.194 0 .487-.07.686-.246l-.088.416c-.287.346-.92.598-1.465.598-.703 0-1.002-.422-.808-1.319l.738-3.468c.064-.293.006-.399-.287-.47l-.451-.081.082-.381 2.29-.287zM8 5.5a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"/>
+                        </svg>
+                    </span>
+                    <div>
+                        <p class="mb-0 fw-medium text-dark" style="font-size:0.84rem;">Cita cancelada</p>
+                        <small class="text-muted" style="font-size:0.72rem;">Roberto Díaz — hace 2h</small>
+                    </div>
+                </div>
+
+                <div class="d-flex align-items-start gap-3 pt-3">
+                    <span class="d-inline-flex align-items-center justify-content-center rounded-circle bg-info bg-opacity-10 text-info flex-shrink-0" style="width:32px;height:32px;">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16">
+                            <path d="M7 14s-1 0-1-1 1-4 5-4 5 3 5 4-1 1-1 1H7Zm4-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/>
+                        </svg>
+                    </span>
+                    <div>
+                        <p class="mb-0 fw-medium text-dark" style="font-size:0.84rem;">Nuevo paciente registrado</p>
+                        <small class="text-muted" style="font-size:0.72rem;">Ana Torres — hoy 08:15</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>

@@ -1,0 +1,80 @@
+﻿@inherits LayoutComponentBase
+
+<!-- Top Navbar -->
+<nav class="navbar navbar-expand-lg shadow-sm" style="background-color: #1e2a4a;">
+    <div class="container-fluid px-4">
+        <!-- Brand -->
+        <a class="navbar-brand d-flex align-items-center gap-2 text-white fw-bold" href="">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm.25-11.25v3h3a.75.75 0 0 1 0 1.5h-3v3a.75.75 0 0 1-1.5 0v-3h-3a.75.75 0 0 1 0-1.5h3v-3a.75.75 0 0 1 1.5 0z"/>
+            </svg>
+            Gestión Clínica
+        </a>
+
+        <!-- Toggler para móvil -->
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain"
+                aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Links + sesión -->
+        <div class="collapse navbar-collapse" id="navbarMain">
+            <!-- Navegación principal -->
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-lg-3 gap-1">
+                <li class="nav-item">
+                    <NavLink class="nav-link text-white opacity-75 px-3 rounded-2" href="" Match="NavLinkMatch.All"
+                             ActiveClass="opacity-100 bg-white bg-opacity-10 fw-semibold">
+                        Inicio
+                    </NavLink>
+                </li>
+                <li class="nav-item">
+                    <NavLink class="nav-link text-white opacity-75 px-3 rounded-2" href="citas"
+                             ActiveClass="opacity-100 bg-white bg-opacity-10 fw-semibold">
+                        Citas Médicas
+                    </NavLink>
+                </li>
+                <li class="nav-item">
+                    <NavLink class="nav-link text-white opacity-75 px-3 rounded-2" href="historial"
+                             ActiveClass="opacity-100 bg-white bg-opacity-10 fw-semibold">
+                        Historial Clínico
+                    </NavLink>
+                </li>
+            </ul>
+
+            <!-- Sesión de usuario -->
+            <div class="d-flex align-items-center gap-2 ms-lg-auto mt-3 mt-lg-0">
+                <!-- Avatar -->
+                <span class="d-inline-flex align-items-center justify-content-center rounded-circle text-white fw-bold border border-2 border-white border-opacity-25"
+                      style="width:34px; height:34px; font-size:0.72rem; background-color: rgba(255,255,255,0.15);">
+                    YW
+                </span>
+                <!-- Nombre -->
+                <div class="d-flex flex-column lh-1">
+                    <span class="text-white fw-semibold" style="font-size:0.82rem;">Dra. Yeniwiwi</span>
+                    <small class="text-white-50" style="font-size:0.68rem;">Medicina General</small>
+                </div>
+                <!-- Cerrar sesión -->
+                <button class="btn btn-sm btn-outline-light border-0 ms-2 d-flex align-items-center opacity-50"
+                        title="Cerrar sesión" style="padding:0.35rem;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd" d="M10 12.5a.5.5 0 0 1-.5.5h-8a.5.5 0 0 1-.5-.5v-9a.5.5 0 0 1 .5-.5h8a.5.5 0 0 1 .5.5v2a.5.5 0 0 0 1 0v-2A1.5 1.5 0 0 0 9.5 2h-8A1.5 1.5 0 0 0 0 3.5v9A1.5 1.5 0 0 0 1.5 14h8a1.5 1.5 0 0 0 1.5-1.5v-2a.5.5 0 0 0-1 0v2z"/>
+                        <path fill-rule="evenodd" d="M15.854 8.354a.5.5 0 0 0 0-.708l-3-3a.5.5 0 0 0-.708.708L14.293 7.5H5.5a.5.5 0 0 0 0 1h8.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3z"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- Contenido principal -->
+<div class="bg-light" style="min-height: calc(100vh - 56px);">
+    <div class="container-fluid px-4 py-4" style="max-width: 1140px;">
+        @Body
+    </div>
+</div>
+
+<div id="blazor-error-ui" data-nosnippet>
+    An unhandled error has occurred.
+    <a href="." class="reload">Reload</a>
+    <span class="dismiss">🗙</span>
+</div>
